@@ -1,0 +1,8 @@
+{
+    "dejavu sans": {
+        "bold": "C:\\Users\\DELL\\Desktop\\lycee_res\\lphl_booking\\vendor\\dompdf\\dompdf\/lib\/fonts\/DejaVuSans-Bold",
+        "bold_italic": "C:\\Users\\DELL\\Desktop\\lycee_res\\lphl_booking\\vendor\\dompdf\\dompdf\/lib\/fonts\/DejaVuSans-BoldOblique",
+        "italic": "C:\\Users\\DELL\\Desktop\\lycee_res\\lphl_booking\\vendor\\dompdf\\dompdf\/lib\/fonts\/DejaVuSans-Oblique",
+        "normal": "dejavu_sans_normal_f07ddbf59a2f154cac65e776fcc25e47"
+    }
+}

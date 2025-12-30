@@ -1,0 +1,19 @@
+<?php
+
+
+namespace App\Imports;
+
+use App\Models\Classe;
+use Maatwebsite\Excel\Concerns\ToModel;
+use Maatwebsite\Excel\Concerns\WithHeadingRow;
+
+class ClassesImport implements ToModel, WithHeadingRow
+{
+    public function model(array $row)
+    {
+        return new Classe([
+            'nom' => $row['nom'] ?? null,
+            'niveau_id' => $row['niveau_id'] ?? null,
+        ]);
+    }
+}
